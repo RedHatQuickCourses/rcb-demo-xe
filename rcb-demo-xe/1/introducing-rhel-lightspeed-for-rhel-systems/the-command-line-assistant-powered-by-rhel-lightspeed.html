@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>The command-line assistant powered by RHEL Lightspeed :: RHEL Lightspeed for RHEL Systems</title>
+    <link rel="prev" href="introducing-rhel-lightspeed-for-rhel-systems.html">
+    <link rel="next" href="overview-of-the-command-line-assistant.html">
+    <meta name="generator" content="Antora 3.1.3">
+    <link rel="stylesheet" href="../../../_/css/site.css">
+    <script>var uiRootPath = '../../../_'</script>
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="https://www.redhat.com" target="_blank"><img src="../../../_/img/redhat-logo.png" height="40px" alt="Red Hat"></a>
+      <a class="navbar-item" style="font-size: 24px; color: white" href="../../..">RHEL Lightspeed for RHEL Systems</a>
+      <button class="navbar-burger" data-target="topbar-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="https://github.com/RedHatQuickCourses/REPLACEREPONAME/issues" target="_blank">Report Issues</a>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="rcb-demo-xe" data-version="1">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <h3 class="title"><a href="../index.html">RHEL Lightspeed for RHEL Systems</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../index.html">Home</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../LABENV/index.html">Lab Environment</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="introducing-rhel-lightspeed-for-rhel-systems.html">Introducing RHEL Lightspeed for RHEL Systems</a>
+<ul class="nav-list">
+  <li class="nav-item is-current-page" data-depth="2">
+    <a class="nav-link" href="the-command-line-assistant-powered-by-rhel-lightspeed.html">The command-line assistant powered by RHEL Lightspeed</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="overview-of-the-command-line-assistant.html">Overview of the command-line assistant</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="features-and-capabilities.html">Features and capabilities</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="../rhel-lightspeed-use-of-generative-ai-functionalities/rhel-lightspeed-use-of-generative-ai-functionalities.html">RHEL Lightspeed Use of Generative AI Functionalities</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../rhel-lightspeed-use-of-generative-ai-functionalities/rhel-lightspeeds-integration-with-watsonx-ai-api-llm.html">RHEL Lightspeed&#8217;s integration with WatsonX AI API LLM</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../rhel-lightspeed-use-of-generative-ai-functionalities/saas-external-infrastructure-deployment.html">SaaS external infrastructure deployment</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="../red-hat-enterprise-linux-10-interacting-with-the-command-line-assistant-powered-by-rhel-lightspeed/red-hat-enterprise-linux-10-interacting-with-the-command-line-assistant-powered-by-rhel-lightspeed.html">Red Hat Enterprise Linux 10 Interacting with the Command-Line Assistant Powered by RHEL Lightspeed</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../red-hat-enterprise-linux-10-interacting-with-the-command-line-assistant-powered-by-rhel-lightspeed/utilizing-ai-driven-expertise-for-system-configuration-management-and-troubleshooting.html">Utilizing AI-driven expertise for system configuration, management, and troubleshooting</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="../hands-on-lab-interacting-with-the-command-line-assistant-powered-by-rhel-lightspeed/hands-on-lab-interacting-with-the-command-line-assistant-powered-by-rhel-lightspeed.html">Hands-on Lab: Interacting with the Command-Line Assistant Powered by RHEL Lightspeed</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../hands-on-lab-interacting-with-the-command-line-assistant-powered-by-rhel-lightspeed/practical-exercises-to-leverage-the-command-line-assistant-for-various-rhel-tasks.html">Practical exercises to leverage the command-line assistant for various RHEL tasks</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../appendix/appendix.html">Appendix</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">RHEL Lightspeed for RHEL Systems</span>
+    <span class="version">1</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <a class="title" href="../index.html">RHEL Lightspeed for RHEL Systems</a>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="../index.html">1</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="../index.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="../index.html">RHEL Lightspeed for RHEL Systems</a></li>
+    <li><a href="introducing-rhel-lightspeed-for-rhel-systems.html">Introducing RHEL Lightspeed for RHEL Systems</a></li>
+    <li><a href="the-command-line-assistant-powered-by-rhel-lightspeed.html">The command-line assistant powered by RHEL Lightspeed</a></li>
+  </ul>
+</nav>
+</div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">The command-line assistant powered by RHEL Lightspeed</h1>
+<div class="sect1">
+<h2 id="_the_command_line_assistant_powered_by_rhel_lightspeed"><a class="anchor" href="#_the_command_line_assistant_powered_by_rhel_lightspeed"></a>The Command-Line Assistant Powered by RHEL Lightspeed</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The command-line assistant powered by RHEL Lightspeed is an optional AI-driven tool integrated into the Red Hat Enterprise Linux (RHEL) 10 command-line interface. This intelligent assistant harnesses the power of Red Hat&#8217;s extensive knowledge base, including Knowledge Centered Service (KCS) articles and official RHEL documentation, to provide users with a wealth of information and support.</p>
+</div>
+<div class="paragraph">
+<p><strong>1.1 Overview of the Command-Line Assistant</strong></p>
+</div>
+<div class="paragraph">
+<p>The command-line assistant powered by RHEL Lightspeed is designed to simplify various RHEL-related tasks, making it an invaluable resource for both novice and experienced users. Its capabilities include:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Answering RHEL-related questions:</strong> Users can ask specific questions about RHEL features, commands, or configurations, and the assistant will provide accurate and relevant information from Red Hat&#8217;s knowledge base.</p>
+</li>
+<li>
+<p><strong>Troubleshooting and issue resolution:</strong> The assistant can help diagnose and fix common RHEL issues by suggesting solutions based on Red Hat&#8217;s extensive troubleshooting guides and best practices.</p>
+</li>
+<li>
+<p><strong>Log file interpretation:</strong> Users can seek assistance in understanding complex log files, enabling them to quickly identify and address system issues.</p>
+</li>
+<li>
+<p><strong>Recommendations:</strong> The command-line assistant can offer tailored recommendations for implementing new RHEL features or optimizing existing configurations based on the user&#8217;s specific needs and environment.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p><strong>1.2 Features and Capabilities</strong></p>
+</div>
+<div class="paragraph">
+<p>The command-line assistant powered by RHEL Lightspeed offers several key features and capabilities to enhance the RHEL user experience:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Interactive workflows:</strong> The assistant facilitates interactive problem-solving sessions, guiding users through step-by-step processes to implement new features, find information, or troubleshoot issues.</p>
+</li>
+<li>
+<p><strong>Context-aware responses:</strong> By leveraging RHEL Lightspeed&#8217;s intelligent algorithms, the assistant delivers contextually relevant responses, ensuring that users receive accurate and actionable information.</p>
+</li>
+<li>
+<p><strong>Integration with external resources:</strong> The assistant seamlessly accesses and incorporates data from various Red Hat resources, including KCS articles, RHEL documentation, and other relevant materials, to provide comprehensive support.</p>
+</li>
+<li>
+<p><strong>Customizable settings:</strong> Users can tailor the assistant&#8217;s behavior and output to suit their preferences, such as adjusting the level of detail in responses or selecting specific knowledge sources</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<nav class="pagination">
+  <span class="prev"><a href="introducing-rhel-lightspeed-for-rhel-systems.html">Introducing RHEL Lightspeed for RHEL Systems</a></span>
+  <span class="next"><a href="overview-of-the-command-line-assistant.html">Overview of the command-line assistant</a></span>
+</nav>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  <img src="../../../_/img/rhl-logo-red.png" height="40px" alt="Red Hat"  href="https://redhat.com" >
+</footer><script id="site-script" src="../../../_/js/site.js" data-ui-root-path="../../../_"></script>
+<script async src="../../../_/js/vendor/highlight.js"></script>
+  </body>
+</html>
