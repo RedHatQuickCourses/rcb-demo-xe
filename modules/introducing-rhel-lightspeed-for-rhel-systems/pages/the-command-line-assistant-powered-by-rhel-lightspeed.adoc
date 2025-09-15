@@ -1,0 +1,29 @@
+#  The command-line assistant powered by RHEL Lightspeed
+
+== The Command-Line Assistant Powered by RHEL Lightspeed
+
+The command-line assistant powered by RHEL Lightspeed is an optional AI-driven tool integrated into the Red Hat Enterprise Linux (RHEL) 10 command-line interface. This intelligent assistant harnesses the power of Red Hat's extensive knowledge base, including Knowledge Centered Service (KCS) articles and official RHEL documentation, to provide users with a wealth of information and support.
+
+**1.1 Overview of the Command-Line Assistant**
+
+The command-line assistant powered by RHEL Lightspeed is designed to simplify various RHEL-related tasks, making it an invaluable resource for both novice and experienced users. Its capabilities include:
+
+- **Answering RHEL-related questions:** Users can ask specific questions about RHEL features, commands, or configurations, and the assistant will provide accurate and relevant information from Red Hat's knowledge base.
+
+- **Troubleshooting and issue resolution:** The assistant can help diagnose and fix common RHEL issues by suggesting solutions based on Red Hat's extensive troubleshooting guides and best practices.
+
+- **Log file interpretation:** Users can seek assistance in understanding complex log files, enabling them to quickly identify and address system issues.
+
+- **Recommendations:** The command-line assistant can offer tailored recommendations for implementing new RHEL features or optimizing existing configurations based on the user's specific needs and environment.
+
+**1.2 Features and Capabilities**
+
+The command-line assistant powered by RHEL Lightspeed offers several key features and capabilities to enhance the RHEL user experience:
+
+- **Interactive workflows:** The assistant facilitates interactive problem-solving sessions, guiding users through step-by-step processes to implement new features, find information, or troubleshoot issues.
+
+- **Context-aware responses:** By leveraging RHEL Lightspeed's intelligent algorithms, the assistant delivers contextually relevant responses, ensuring that users receive accurate and actionable information.
+
+- **Integration with external resources:** The assistant seamlessly accesses and incorporates data from various Red Hat resources, including KCS articles, RHEL documentation, and other relevant materials, to provide comprehensive support.
+
+- **Customizable settings:** Users can tailor the assistant's behavior and output to suit their preferences, such as adjusting the level of detail in responses or selecting specific knowledge sources

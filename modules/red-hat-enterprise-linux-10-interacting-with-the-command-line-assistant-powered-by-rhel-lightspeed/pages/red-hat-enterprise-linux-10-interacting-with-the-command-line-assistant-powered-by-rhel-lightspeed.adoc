@@ -1,0 +1,11 @@
+#  Red Hat Enterprise Linux 10 Interacting with the Command-Line Assistant Powered by RHEL Lightspeed
+
+- **Red Hat Enterprise Linux (RHEL) 10 Interacting with the Command-Line Assistant Powered by RHEL Lightspeed**
+
+  - This topic focuses on utilizing the AI-driven command-line assistant, powered by RHEL Lightspeed, for configuring, managing, and troubleshooting RHEL 10 systems.
+  - Users can ask questions, attach files, and review interaction history to enhance system administration tasks.
+  - The command-line assistant can capture terminal activity and accept feedback on its responses for continuous improvement.
+  - It aids in debugging and resolving system issues, such as troubleshooting the SSHD service failure or SELinux problems.
+  - This approach streamlines RHEL 10 management by integrating generative AI functionalities, making complex tasks more accessible and efficient.
+  - Key features include asking questions, file attachment, history checking, command output redirection, terminal activity capture, and feedback submission.
+  - This interaction model empowers users to leverage AI-driven expertise for various RHEL tasks, as outlined in the hands-on lab exercises.

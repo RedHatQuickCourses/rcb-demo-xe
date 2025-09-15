@@ -1,0 +1,35 @@
+#  Overview of the command-line assistant
+
+== Introducing RHEL Lightspeed for RHEL Systems
+
+=== Overview of the Command-Line Assistant
+
+The command-line assistant, powered by RHEL Lightspeed, is an innovative tool designed to simplify and enhance the interaction with Red Hat Enterprise Linux (RHEL) systems using the command-line interface (CLI). This assistant is tailored to cater to users with varying levels of expertise, from novices to seasoned system administrators.
+
+**Key Features and Capabilities**
+
+1. **AI-Driven Expertise**: The command-line assistant leverages generative AI functionalities, specifically integrated with the WatsonX AI API Large Language Model (LLM), to provide accurate, context-aware responses to user queries. This integration allows for a Software-as-a-Service (SaaS) external infrastructure deployment, ensuring seamless access to advanced AI capabilities without the need for local installations.
+
+2. **Versatile Assistance**: The assistant can help users with a wide range of tasks, including but not limited to:
+   - Answering RHEL-related questions
+   - Guiding users through system configuration processes
+   - Aiding in troubleshooting system issues
+   - Deciphering complex log entries
+
+3. **Interactive Learning**: By engaging with the command-line assistant, users can learn practical CLI skills and gain insights into RHEL system management.
+
+4. **Secure and Private**: The command-line assistant ensures secure handling of user data and interactions. It logs and stores complete transcripts of conversations for future reference and learning, while respecting user privacy and data security protocols.
+
+5. **Feedback Mechanism**: Users can submit feedback about the assistant's responses, which contributes to continuous improvement and refinement of the AI model.
+
+**Process Flow for Input and Output**
+
+The command-line assistant follows a structured process flow for handling user inputs and generating outputs:
+
+1. **Input Reception**: The assistant receives the user's query, which is then logged and stored for future reference.
+
+2. **Backend Processing**: The input is processed by the backend, which involves searching for relevant knowledge related to the user's query.
+
+3. **AI Inference**: The query, along with relevant knowledge and other instructions, is sent for AI inference using the configured LLM provider.
+
+4. **Output Generation**: The assistant generates a response based on the AI inference and

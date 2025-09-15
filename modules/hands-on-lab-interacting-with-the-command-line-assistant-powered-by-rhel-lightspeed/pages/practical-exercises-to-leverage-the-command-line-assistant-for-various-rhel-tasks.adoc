@@ -1,0 +1,52 @@
+#  Practical exercises to leverage the command-line assistant for various RHEL tasks
+
+== Hands-on Lab: Interacting with the Command-Line Assistant Powered by RHEL Lightspeed
+
+In this hands-on lab, you will learn to effectively utilize the command-line assistant powered by RHEL Lightspeed for various Red Hat Enterprise Linux (RHEL) 10 tasks. The lab is designed to provide practical experience in leveraging AI-driven expertise for system configuration, management, and troubleshooting.
+
+### 4.1 Asking Questions to the Command-Line Assistant
+
+Begin by familiarizing yourself with the command-line interface of the assistant. To initiate a conversation, simply type `rhel-lightsspeed` followed by your query. For example:
+
+```
+rhel-lightsspeed How do I check the system's disk usage?
+```
+
+The assistant will respond with detailed instructions or direct commands to address your query.
+
+### 4.2 Attaching a File to Your Questions to the Command-Line Assistant
+
+In some cases, providing context or specific configuration files can help the assistant offer more accurate guidance. To attach a file, use the following command syntax:
+
+```
+rhel-lightsspeed --attach <file_path> <your_query>
+```
+
+Replace `<file_path>` with the actual path to the file you want to share and `<your_query>` with your question or issue.
+
+### 4.3 Checking Your History Interaction with the Command-Line Assistant
+
+To review past interactions with the command-line assistant, use the following command:
+
+```
+rhel-lightspeed history
+```
+
+This command will display a list of your previous queries and the corresponding responses, allowing you to revisit information or track your learning progress.
+
+### 4.4 Redirecting a Command Output to the Command-Line Assistant
+
+If you encounter an issue while executing a command, you can redirect the output to the command-line assistant for analysis. Use the following command syntax:
+
+```
+rhel-lightspeed analyze <command>
+```
+
+Replace `<command>` with the command that produced the error or unexpected output. The assistant will examine the output and provide potential solutions or recommendations.
+
+### 4.5 Enabling the Command-Line Assistant to Capture Your Terminal Activity
+
+To enable the command-line assistant to monitor and learn from your terminal activity, use the following command:
+
+```
+rhel-lights

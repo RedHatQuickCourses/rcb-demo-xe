@@ -1,0 +1,21 @@
+#  Features and capabilities
+
+== 1.1. THE COMMAND-LINE ASSISTANT POWERED BY RHEL LIGHTSPEED
+
+The command-line assistant powered by RHEL Lightspeed is an optional AI tool integrated within the RHEL command-line interface. It harnesses information from various Red Hat resources, including Knowledge Centered Service (KCS) articles and RHEL documentation, to provide comprehensive assistance. Here are its key features and capabilities:
+
+= Features
+
+* **RHEL-related question answering:** The assistant can answer a wide range of questions pertaining to Red Hat Enterprise Linux, helping users understand system functionalities, configurations, and more.
+* **Troubleshooting and issue resolution:** It offers guidance for diagnosing and fixing issues, leveraging the extensive knowledge base of Red Hat.
+* **Log file interpretation:** The assistant can help users comprehend complex log files, making it easier to identify and address problems.
+* **Recommendations:** Users can seek advice on best practices, optimal configurations, and other recommendations based on Red Hat's expertise.
+* **Interactive workflows:** The command-line assistant supports interactive workflows, enabling users to solve issues, implement new RHEL features, and find information efficiently.
+
+= Capabilities
+
+* **Proxy service requests:** The assistant can proxy all requests from RHEL systems through a single internet-connected proxy system, allowing offline or restricted environments to access online resources.
+* **No direct system information access:** While the command-line assistant does not have direct access to system information, users can include relevant environmental details in their queries, which are then sent to the LLM provider for more accurate responses.
+* **Lifecycle alignment:** The command-line assistant follows the RHEL lifecycle, ensuring that the information and support it provides remain up-to-date and relevant.
+
+By utilizing these features and capabilities, users can effectively leverage the command-line assistant powered by RHEL Lightspeed for various RHEL tasks, enhancing their productivity and system management skills.

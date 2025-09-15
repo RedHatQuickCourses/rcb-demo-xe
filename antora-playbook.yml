@@ -1,6 +1,6 @@
 site:
-  title: FIXME Course Title
-  start_page: REPLACEREPONAME::index.adoc
+  title:  RHEL Lightspeed for RHEL Systems
+  start_page: rcb-demo-xe::index.adoc
 
 content:
   sources:

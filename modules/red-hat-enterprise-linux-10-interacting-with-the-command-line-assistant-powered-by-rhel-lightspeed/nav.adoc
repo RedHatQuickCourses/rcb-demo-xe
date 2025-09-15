@@ -1,0 +1,2 @@
+* xref:red-hat-enterprise-linux-10-interacting-with-the-command-line-assistant-powered-by-rhel-lightspeed.adoc[]
+** xref:utilizing-ai-driven-expertise-for-system-configuration-management-and-troubleshooting.adoc[]

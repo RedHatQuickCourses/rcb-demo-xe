@@ -1,0 +1,32 @@
+#  SaaS external infrastructure deployment
+
+== RHEL Lightspeed Use of Generative AI Functionalities
+
+In this section, we will explore how RHEL Lightspeed leverages generative AI functionalities through its integration with the WatsonX AI API LLM (Large Language Model). This integration enables a Software-as-a-Service (SaaS) external infrastructure deployment, allowing users to harness the power of AI for managing and optimizing their Red Hat Enterprise Linux (RHEL) systems.
+
+### SaaS External Infrastructure Deployment
+
+RHEL Lightspeed's integration with WatsonX AI API LLM facilitates a SaaS-based external infrastructure deployment. This setup allows users to access advanced AI capabilities without the need for on-premises hardware or software installations. The following steps outline the process of deploying RHEL Lightspeed with the WatsonX AI API LLM in a SaaS environment:
+
+1. **Create a WatsonX AI API Account**
+   - Visit the IBM Cloud website and sign up for a WatsonX AI API account if you don't already have one.
+   - Create an instance of the LLM model suitable for your requirements.
+
+2. **Configure RHEL Lightspeed for SaaS Deployment**
+   - Ensure that your RHEL systems are registered with Red Hat Subscription Management (RHSM) and have the necessary entitlements for RHEL Lightspeed.
+   - Install the RHEL Lightspeed command-line assistant as described in Chapter 2 of the training content.
+
+3. **Connect RHEL Lightspeed to WatsonX AI API LLM**
+   - Obtain the API endpoint and authentication credentials for the WatsonX AI API LLM instance you created earlier.
+   - Update the RHEL Lightspeed configuration file (`/etc/xdg/command-line-assistant/config.toml`) to include the WatsonX AI API LLM endpoint and authentication details.
+
+   Example configuration:
+   ```
+   [ai_api]
+   endpoint = "https://api.watsonx.ibm.com/api/llm/v1"
+   auth_token = "YOUR_AUTH_TOKEN"
+   ```
+
+4. **Test the Connection**
+   - Verify that RHEL Lightspeed can successfully communicate with the WatsonX AI API LLM by running a simple command, such as `clg help`.
+   - If the connection is successful, you should see the AI-driven suggestions and recommendations from the LLM

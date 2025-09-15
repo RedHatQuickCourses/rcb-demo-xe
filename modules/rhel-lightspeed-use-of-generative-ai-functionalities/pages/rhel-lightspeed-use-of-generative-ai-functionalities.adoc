@@ -1,0 +1,8 @@
+#  RHEL Lightspeed Use of Generative AI Functionalities
+
+- RHEL Lightspeed harnesses the power of generative AI through its integration with the WatsonX AI API LLM.
+- This Large Language Model (LLM) is deployed as a SaaS external infrastructure, enabling seamless access to advanced AI capabilities.
+- The integration allows RHEL Lightspeed to provide expert advice and assistance, drawing from extensive Red Hat knowledge resources.
+- Users can leverage this functionality for system configuration, management, and troubleshooting tasks.
+- The AI-driven approach enhances the command-line assistant's ability to understand and respond to complex queries in natural language.
+- This integration empowers users to make informed decisions and resolve issues more efficiently, leveraging the vast knowledge base of Red Hat.

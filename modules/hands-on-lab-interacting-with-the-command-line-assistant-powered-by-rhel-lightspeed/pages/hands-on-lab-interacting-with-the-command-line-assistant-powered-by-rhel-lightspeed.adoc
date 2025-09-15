@@ -1,0 +1,12 @@
+#  Hands-on Lab: Interacting with the Command-Line Assistant Powered by RHEL Lightspeed
+
+**Hands-on Lab: Interacting with the Command-Line Assistant Powered by RHEL Lightspeed**
+
+This lab provides practical exercises to help users effectively leverage the command-line assistant powered by RHEL Lightspeed for various Red Hat Enterprise Linux (RHEL) tasks. Participants will learn to utilize AI-driven expertise for system configuration, management, and troubleshooting. Key activities include asking questions to the command-line assistant, interpreting responses, and applying the gained knowledge to real-world scenarios. This hands-on experience ensures users can confidently use the command-line assistant for improved RHEL system management.
+
+* Practical exercises for using the command-line assistant
+* Focus on system configuration, management, and troubleshooting
+* Hands-on application of AI-driven expertise
+* Interpreting responses from the command-line assistant
+* Real-world scenario implementation
+* Enhanced confidence in using the command-line assistant for RHEL management

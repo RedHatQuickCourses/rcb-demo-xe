@@ -1,0 +1,8 @@
+#  Introducing RHEL Lightspeed for RHEL Systems
+
+- **RHEL Lightspeed for RHEL Systems** is a command-line assistant that leverages the power of Red Hat Enterprise Linux (RHEL) to provide an AI-driven solution for system configuration, management, and troubleshooting.
+  - It offers an overview of the command-line assistant, detailing its features and capabilities.
+  - The assistant is powered by RHEL Lightspeed, which integrates with the WatsonX AI API LLM, deployed as a SaaS external infrastructure.
+  - This integration enables RHEL Lightspeed to harness generative AI functionalities, enhancing its ability to assist users in various RHEL tasks.
+  - Users can interact with the command-line assistant to gain AI-driven expertise, making system administration more efficient and less error-prone.
+  - The hands-on lab section provides practical exercises to help users effectively utilize the command-line assistant for RHEL tasks.
